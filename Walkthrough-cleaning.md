@@ -11,4 +11,19 @@ Imagine you are a data analyst working for a marketing agency based in San Franc
 * Identify the top-rated shops
 * See the ratings and locations of boba tea shops in San Francisco
 
+
+***
+
+**Setting up the spreadsheet**
+
+Steps:
+1. open the dataset on Excel;
+
 ![image](https://user-images.githubusercontent.com/112827119/188331602-0f156559-546d-4a7c-8a91-06da1627ea7f.png)
+
+2. select all the cells and double-click to resize the columns.
+
+![image](https://user-images.githubusercontent.com/112827119/188331820-7ea4d8c7-b941-40d4-b621-a79bdb24e280.png)
+
+***
+
