@@ -101,3 +101,79 @@ Just to double-check if there isn't more rows with the wrong rating, I used the 
 
 ***
 
+### Step 3: Search for blanks
+
+Well, to search for blanks I have a little trick that help me to save a lot of time, and live a scroll-free life.
+Since I have the Filter option activated, I searched through the columns filter to see if there was the "(Blanks)" option. And I happened that the column D (Address) has it.
+
+![image](https://user-images.githubusercontent.com/112827119/188335928-ea652eb1-cd94-4de4-8740-59d4c58d906c.png)
+
+### Extra (trying to save blank data)
+
+Here I thought a couple of things out of order, so try to follow up (_if you can_): "hmm, let me see if I can fill them with similar data, this way I won't have to discard it."; "I'll check if the addresses match, so I can fill the blanks"; something like that. This part is out of script, and it was just me being extra, you can skip if you want to.
+
+1. I've highlighted the blanks after filtering them;
+
+![image](https://user-images.githubusercontent.com/112827119/188336302-6bbf4fb4-3216-45e7-a164-907180d10ad4.png)
+
+2. Cleared the filter and used Sort A to Z on column E (City);
+
+![image](https://user-images.githubusercontent.com/112827119/188336519-39d91e49-2f7f-4425-afa3-7aef9185a630.png)
+
+3. Now that my data is alphabetic order according to city, I'll use Conditional Formatting > Highlight Cells Rules > Duplicate Values on column F (lat-long) to verify if there are similar addresses that can help me fill the blanks. 
+
+![image](https://user-images.githubusercontent.com/112827119/188336630-7176b37b-3e30-4cad-b437-32e9478b9b2b.png)
+
+4. Filtered by color to see if there were matches, but it didn't.
+
+![image](https://user-images.githubusercontent.com/112827119/188336926-cb7dbede-dbc2-4a52-8f4a-4bba894a0194.png)
+
+### End of Extra (trying to save blank data)
+
+5. So I had to delete the rows, because there was no way of saving them. F
+
+![image](https://user-images.githubusercontent.com/112827119/188337033-5dad8547-fd4d-446f-b62a-323814049de2.png)
+
+### End of Step 3: Search for blanks
+
+***
+
+### Step 4: Typos control
+
+While I was trying to save the data from deletion, I saw that there were typos on the dataset, so I'll clean it.
+
+Again I've checked the data through the Filters, and found how it was represented. The problem was the accent.
+
+![image](https://user-images.githubusercontent.com/112827119/188337635-02baeed0-7482-4f47-b08a-8e9ca548332c.png)
+
+To solve it I copied the word with the issues, "cafÃ©", and pressed CTRL+F to open Find and Replace, after that I pasted the word and clicked Find All. There was 6 errors. 
+
+![image](https://user-images.githubusercontent.com/112827119/188337790-9f0817c3-76fb-467e-9334-fe03dc0b5780.png)
+
+Then, I observed that the issue was with the word "é", so I replaced the typo "Ã©" for the word "e", fixing all the issues at once.
+
+![image](https://user-images.githubusercontent.com/112827119/188338127-cd438a06-f80d-458f-aba1-ca8fc38fa881.png)
+### End of Step 4: Typos control
+
+***
+### Step 5: I don't need extra Space!
+
+Time to get rid of these extra spaces that can get in the way of the analysis. Lesssgo!
+
+![image](https://user-images.githubusercontent.com/112827119/188338317-37f469f5-f262-43dc-b9a0-de5421fa7fcc.png)
+
+Inserted a new column to put the clean data.
+
+![image](https://user-images.githubusercontent.com/112827119/188338388-f4b87128-6243-4bd7-a37e-8121281e3e32.png)
+
+Named the column as "city_trimmed" to distinguish from the previous one. Also, used the TRIM function to clean the extra spaces
+
+![image](https://user-images.githubusercontent.com/112827119/188338620-cbd3c813-e042-4840-b600-ffe4f7c84a2c.png)
+
+Copied the results of the "city_trimmed" then used Paste Option Values
+
+![image](https://user-images.githubusercontent.com/112827119/188339005-368e4f15-28f6-40a3-9c53-6249c5add58b.png)
+
+After that, deleted the "city_trimmed" column. The spreadsheet now looks like this:
+
+![image](https://user-images.githubusercontent.com/112827119/188339064-c71287c9-a6f4-42e4-8057-657afb4e38b8.png)
