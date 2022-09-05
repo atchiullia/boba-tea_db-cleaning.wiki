@@ -5,13 +5,11 @@ This wiki is a self guide/reminder/something to get me documenting my Data Clean
 I started this documentation on Kaggle, but my images weren't showing, and I need something very detailed to have as a guide for my own good. 
 
 ***
+I'll be cleaning the data from the following challenge, present on [Google Data Analytics Professional Certificate](https://www.coursera.org/professional-certificates/google-data-analytics).
 
 Imagine you are a data analyst working for a marketing agency based in San Francisco. The marketing agency wants to contact local boba tea shops to inquire about a potential collaboration for a new marketing campaign. The agency plans to visit the **top-rated shops within a 10-mile radius of the center of their target area**. To assist with planning, the agency asks your team to review external data related to **ratings and locations of boba tea shops in San Francisco**. One of your teammates has created a spreadsheet from an online source. However, the data is not in the greatest shape.
 
-* Identify the top-rated shops
-* See the ratings and locations of boba tea shops in San Francisco
-
-Extra infos:
+## Extra infos:
 
 ![image](https://user-images.githubusercontent.com/112827119/188331938-4bdf2a5c-d362-4b56-bc76-aaed660bcc85.png)
 
@@ -177,3 +175,30 @@ Copied the results of the "city_trimmed" then used Paste Option Values
 After that, deleted the "city_trimmed" column. The spreadsheet now looks like this:
 
 ![image](https://user-images.githubusercontent.com/112827119/188339064-c71287c9-a6f4-42e4-8057-657afb4e38b8.png)
+
+### End of Step 5: I don't need extra Space!
+
+
+***
+
+### Step 6: Splitting Lat-Long
+
+Using the TEXTSPLIT function, divided the columns into two.
+
+![image](https://user-images.githubusercontent.com/112827119/188349336-42496e71-621b-4aff-8ae9-59072e3fda26.png)
+
+And now it's just repeat the Copy + Paste Option Values to replace the old data.
+
+The longitude should be negative, so I tried to multiply for -1, but it messed up the original longitude. Keeping that in mind, I had to opt to use a little "gambiarra" by creating a new column with "-" and using the CONCATENATE function to get what I wanted.
+
+![image](https://user-images.githubusercontent.com/112827119/188352181-54aabd7b-7a99-42d1-b966-72ec51b7ab5b.png)
+
+After another Copy + Paste Option Values to replace the old data, the data set ended up looking like this:
+
+![image](https://user-images.githubusercontent.com/112827119/188353363-f2b069cc-3655-43c4-99ae-5c608d38d232.png)
+
+## Before and After
+
+![image](https://user-images.githubusercontent.com/112827119/188353661-9e1f5139-f142-4f53-886c-711bcbdf74a4.png)
+
+![image](https://user-images.githubusercontent.com/112827119/188353602-140bf985-e5e5-4a2a-926e-5a549a94aee6.png)
