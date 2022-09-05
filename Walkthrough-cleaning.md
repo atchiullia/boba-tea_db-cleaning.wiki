@@ -197,6 +197,8 @@ After another Copy + Paste Option Values to replace the old data, the data set e
 
 ![image](https://user-images.githubusercontent.com/112827119/188353363-f2b069cc-3655-43c4-99ae-5c608d38d232.png)
 
+## **End of the data cleaning process**
+
 ## Before and After
 
 ![image](https://user-images.githubusercontent.com/112827119/188353661-9e1f5139-f142-4f53-886c-711bcbdf74a4.png)
